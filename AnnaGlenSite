@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sining ng Panitikan Portfolio</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #f5f3ef;
+            color: #2c2c2c;
+            margin: 0; padding: 0;
+            scroll-behavior: smooth; /* Para swabe ang pag-scroll sa tula */
+        }
+
+        header {
+            background: #630000;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            border-bottom: 4px solid #b8860b;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .section-card {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        h2 { color: #630000; margin-bottom: 20px; }
+
+        /* MGA BUTTONS */
+        .btn-box {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 15px 25px;
+            background-color: #fdfaf1;
+            color: #630000;
+            text-decoration: none;
+            border: 2px solid #630000;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: #630000;
+            color: white;
+        }
+
+        /* TULA DISPLAY AREA */
+        .poem-container {
+            margin-top: 50px;
+            background: #fff;
+            padding: 40px;
+            border-left: 10px solid #b8860b;
+            border-right: 1px solid #ddd;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .poem-title {
+            font-size: 2em;
+            color: #630000;
+            margin-bottom: 20px;
+            text-decoration: underline;
+        }
+
+        .poem-content {
+            white-space: pre-line; /* Panatilihin ang line breaks */
+            font-size: 1.2em;
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+        footer { text-align: center; padding: 40px; color: #888; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Aklatan ng Panitikan</h1>
+    <p>FIL 211 & EDUC 322</p>
+</header>
+
+<div class="container">
+
+    <div class="section-card">
+        <h2>FIL 211: Panitikan ng Pilipinas</h2>
+        <div class="btn-box">
+            <a href="#tula-section" class="button">📜 Basahin ang Tula</a>
+            <a href="#kuwento-section" class="button">📖 Maikling Kuwento</a>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <h2>EDUC 322: Pagtuturo ng Panitikan</h2>
+        <div class="btn-box">
+            <a href="#tula-section" class="button">📜 Basahin ang Tula</a>
+            <a href="#kuwento-section" class="button">📖 Maikling Kuwento</a>
+        </div>
+    </div>
+
+    <hr>
+
+    <div id="tula-section" class="poem-container">
+        <div class="poem-title">Sa Gilid ng Mata</div>
+        <div class="poem-content">
+Minsan, ang ganda ay wala sa malayo,
+Wala sa ingay o sa rurok ng palasyo.
+Nasa singit ng kalsada, sa damong ligaw,
+Na kahit natapakan ay pilit sumisibol sa araw.
+
+Nasa unang higop ng mainit na kape,
+Sa pagitan ng pagod at ngiting pasetse.
+Nasa hanging dumaan, na humalik sa pisngi,
+Paalalang huminga sa gitna ng pighati.
+
+Hindi kailangang laging magarbo ang tula,
+Minsan sapat na ang payapang pagtulala.
+Dahil sa dulo ng bawat "kahit ano" na sagot,
+May lalim ng kwentong hindi mo lang maabot.
+        </div>
+        <br>
+        <a href="#" style="color: #888;">↑ Balik sa itaas</a>
+    </div>
+
+    <div id="kuwento-section" class="poem-container" style="border-left-color: #555; margin-top: 100px;">
+        <div class="poem-title">Maikling Kuwento</div>
+        <div class="poem-content">
+            <i>Wala pang nilalaman ang section na ito. Ipadala ang iyong kuwento para mailagay natin dito.</i>
+        </div>
+        <br>
+        <a href="#" style="color: #888;">↑ Balik sa itaas</a>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Proyekto sa Panitikan</p>
+</footer>
+
+</body>
+</html>
